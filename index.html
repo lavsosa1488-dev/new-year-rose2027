@@ -46,7 +46,7 @@ function resize() {
 
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-    scale = Math.min(W, H) / 570;
+    scale = Math.min(W, H) / 450;
 }
 
 window.addEventListener("resize", resize);
@@ -97,7 +97,7 @@ function drawWords(length, width, opacity) {
     ctx.globalAlpha = opacity;
     ctx.clip();
 
-    ctx.font = "bold 9px Arial";
+    ctx.font = "bold 10px Arial";
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
 
